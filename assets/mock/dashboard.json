@@ -1,0 +1,94 @@
+
+[
+  {
+    "client_id": 1,
+    "total_voters": 285420,
+    "total_booths": 298,
+    "voter_outreach": 76.5,
+    "resolved_grievances": 1248,
+    "pending_grievances": 186,
+    "sentiment": {
+      "positive": 68,
+      "neutral": 22,
+      "negative": 10
+    }
+  },
+  {
+    "client_id": 2,
+    "total_voters": 342180,
+    "total_booths": 356,
+    "voter_outreach": 71.2,
+    "resolved_grievances": 1580,
+    "pending_grievances": 245,
+    "sentiment": {
+      "positive": 61,
+      "neutral": 25,
+      "negative": 14
+    }
+  },
+  {
+    "client_id": 3,
+    "total_voters": 248650,
+    "total_booths": 265,
+    "voter_outreach": 82.4,
+    "resolved_grievances": 980,
+    "pending_grievances": 112,
+    "sentiment": {
+      "positive": 74,
+      "neutral": 18,
+      "negative": 8
+    }
+  },
+  {
+    "client_id": 4,
+    "total_voters": 276340,
+    "total_booths": 289,
+    "voter_outreach": 68.7,
+    "resolved_grievances": 865,
+    "pending_grievances": 198,
+    "sentiment": {
+      "positive": 57,
+      "neutral": 28,
+      "negative": 15
+    }
+  },
+  {
+    "client_id": 5,
+    "total_voters": 259780,
+    "total_booths": 310,
+    "voter_outreach": 64.8,
+    "resolved_grievances": 720,
+    "pending_grievances": 215,
+    "sentiment": {
+      "positive": 54,
+      "neutral": 30,
+      "negative": 16
+    }
+  },
+  {
+    "client_id": 6,
+    "total_voters": 234560,
+    "total_booths": 278,
+    "voter_outreach": 79.3,
+    "resolved_grievances": 1105,
+    "pending_grievances": 135,
+    "sentiment": {
+      "positive": 72,
+      "neutral": 19,
+      "negative": 9
+    }
+  },
+  {
+    "client_id": 7,
+    "total_voters": 315890,
+    "total_booths": 324,
+    "voter_outreach": 85.1,
+    "resolved_grievances": 1820,
+    "pending_grievances": 168,
+    "sentiment": {
+      "positive": 78,
+      "neutral": 15,
+      "negative": 7
+    }
+  }
+]

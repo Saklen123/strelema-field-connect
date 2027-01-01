@@ -1,0 +1,43 @@
+
+[
+  {
+    "id": 1,
+    "name": "Roads and Infrastructure"
+  },
+  {
+    "id": 2,
+    "name": "Water Supply"
+  },
+  {
+    "id": 3,
+    "name": "Electricity"
+  },
+  {
+    "id": 4,
+    "name": "Sanitation and Waste"
+  },
+  {
+    "id": 5,
+    "name": "Healthcare"
+  },
+  {
+    "id": 6,
+    "name": "Education"
+  },
+  {
+    "id": 7,
+    "name": "Public Safety"
+  },
+  {
+    "id": 8,
+    "name": "Government Schemes"
+  },
+  {
+    "id": 9,
+    "name": "Public Transport"
+  },
+  {
+    "id": 10,
+    "name": "Other"
+  }
+]

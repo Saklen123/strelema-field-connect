@@ -1,0 +1,52 @@
+
+[
+  {
+    "id": 1,
+    "name": "Siddharth Shirole",
+    "constituency": "Shivajinagar",
+    "district": "Pune",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 2,
+    "name": "Rahul Kalate",
+    "constituency": "Chinchwad",
+    "district": "Pune",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 3,
+    "name": "Atul Bhosale",
+    "constituency": "Karad South",
+    "district": "Satara",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 4,
+    "name": "Pankaj Bhoyar",
+    "constituency": "Wardha",
+    "district": "Wardha",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 5,
+    "name": "Pratap Adsul",
+    "constituency": "Daryapur",
+    "district": "Amravati",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 6,
+    "name": "Shambhuraj Desai",
+    "constituency": "Patan",
+    "district": "Satara",
+    "state": "Maharashtra"
+  },
+  {
+    "id": 7,
+    "name": "Ravindra Chavan",
+    "constituency": "Dombivli",
+    "district": "Thane",
+    "state": "Maharashtra"
+  }
+]
